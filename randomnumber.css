@@ -1,0 +1,38 @@
+
+.number{
+   
+    color: white;
+    font-size: 290px;
+    margin-left: 480px;
+    text-shadow: 
+     -1px -1px 0 rgb(0, 0, 0),  /* Top-left shadow */
+     1px -1px 0 rgb(0, 0, 0),  /* Top-right shadow */
+    -1px  1px 0 rgb(0, 0, 0),  /* Bottom-left shadow */
+     1px  1px 0 rgb(0, 0, 0);;
+    
+    
+}
+#button{
+    text-align: center;
+    font-size: 100px;
+    margin-left: 515px;
+    margin-top: 100px;
+    background-color: rgba(0, 106, 255, 0.987);
+    color: white;
+    text-shadow: 
+     -1px -1px 0 rgb(0, 0, 0),  /* Top-left shadow */
+     1px -1px 0 rgb(0, 0, 0),  /* Top-right shadow */
+    -1px  1px 0 rgb(0, 0, 0),  /* Bottom-left shadow */
+     1px  1px 0 rgb(0, 0, 0);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border: solid hsla(0, 0%, 0%, 0.491);
+    border-radius: 15px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.30);
+    font-size: 30px;
+    padding: 20px;
+    width: 200px;
+}
+body{
+    height: 100px;
+    background: url('https://cdn.sanity.io/images/599r6htc/regionalized/9b77f71ca678d0bb77964022ec889ceebbac344a-1440x720.png?q=75&fit=max&auto=format&dpr=2');
+}
